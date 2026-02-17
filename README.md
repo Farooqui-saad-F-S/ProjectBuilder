@@ -49,9 +49,7 @@ Generate ready-to-use:
 - Final validation before submission
 - Ensures project completeness
 - One-click **Submit → GitHub**
-
----
-
+  
 ## 🎨 UI / UX Highlights
 
 - 🌗 Dark / Light mode toggle (persisted)
@@ -63,8 +61,6 @@ Generate ready-to-use:
 
 Inspired by modern developer tools like **GitHub, Linear, and Vercel**.
 
----
-
 ## 🧑‍💻 Tech Stack
 
 - **Frontend:** React + TypeScript
@@ -73,13 +69,3 @@ Inspired by modern developer tools like **GitHub, Linear, and Vercel**.
 - **State:** React hooks
 - **UI Patterns:** SaaS onboarding flow
 - **Deployment:** GitHub Pages / Vercel / Netlify
-
----
-
-## 📦 Installation
-
-```bash
-git clone https://github.com/your-username/pbl-project-builder.git
-cd pbl-project-builder
-npm install
-npm run dev
